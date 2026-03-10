@@ -27,6 +27,8 @@ Except where otherwise noted, this work by the [Decentralized Identity Foundatio
 
 ## Abstract
 
+//todo - who wants to abstract this?
+
 ## Status of This Document
 
 This is a draft specification being developed within the
